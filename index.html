@@ -52,8 +52,8 @@ h2{font-size:clamp(1.8rem,3.8vw,2.7rem);font-weight:800;max-width:22ch}
 #services{background:#f3f3f3}
 #services .fern{width:560px;right:-120px;top:-150px;transform:rotate(52deg);opacity:.92}
 .areas .card h3{font-size:1.05rem}
-.areas .card p{color:#d0d0d0}
-.areas .lead{color:#bbb}
+
+
 .areas .fern{width:620px;right:-130px;top:-220px;transform:rotate(48deg);opacity:.38}
 #process{background:radial-gradient(80% 90% at 85% 30%,#fff,#e6e6e6)}
 #process .fern{width:520px;right:-110px;top:-190px;transform:rotate(50deg)}
@@ -90,7 +90,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .dark .glass:after{background:linear-gradient(112deg,transparent 18%,rgba(255,255,255,.09) 30%,transparent 42%,transparent 55%,rgba(255,255,255,.05) 61%,transparent 68%)}
 .hero h1 em{color:#4d4d4d}
 .card p,.card ul,.steps p,.hero p{color:#161616}
-.areas .card p,.dark .card p{color:#eee}
+.dark .card p{color:#eee}
 .who p,.record span{color:#e6e6e6}
 .steps b,.eyebrow{opacity:.75}
 .fern{animation:sway 14s ease-in-out infinite alternate}
@@ -103,13 +103,40 @@ header .fern.b{height:96%;left:calc(50% - 560px);right:auto;top:14%;transform:ro
 .contact .fern.b{height:120%;left:auto;right:calc(50% - 560px);top:-4%;transform:rotate(36deg);animation-delay:-8s}
 @media(max-width:820px){header .fern.b{left:-210px;top:34%;height:66%}#services .fern.b,#process .fern.b,.areas .fern.b{width:430px;left:-190px;top:46%;opacity:.4}.who .fern.b{right:-250px;top:55%;opacity:.35}.contact .fern.b{right:-180px;opacity:.35}}
 @media(prefers-reduced-motion:reduce){.fern{animation:none}}
+.work .lead{color:#bbb}
+.cases{display:grid;gap:26px;margin-top:48px}
+.case{display:grid;grid-template-columns:5fr 6fr;overflow:hidden}
+.case:nth-child(even) .art{order:2}
+.art{display:flex;align-items:center;padding:28px;background:radial-gradient(90% 90% at 50% 20%,rgba(255,255,255,.1),rgba(0,0,0,.35));min-height:280px}
+.art svg{width:100%;height:auto}
+.body{padding:40px;align-self:center}
+.industry{display:inline-block;font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:5px 13px;margin-bottom:16px}
+.case h3{font-size:1.55rem;margin-bottom:12px}
+.case p{color:#e4e4e4;font-size:.95rem}
+.case ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:22px}
+.case li{font-size:.8rem;padding:5px 12px;border-radius:100px;background:rgba(255,255,255,.1)}
+.work .fern{width:640px;right:-210px;top:-130px;transform:rotate(42deg);opacity:.4}
+.work .fern.b{width:660px;left:-280px;right:auto;top:520px;transform:rotate(-34deg);opacity:.4}
+.areas.dark{background:radial-gradient(80% 90% at 85% 30%,#fff,#e6e6e6);color:var(--ink)}
+@media(max-width:820px){.case{grid-template-columns:1fr}.case:nth-child(even) .art{order:0}.art{min-height:0;padding:18px}.body{padding:26px 24px 30px}.case h3{font-size:1.3rem}.work .fern{width:340px;right:-170px;top:-90px;opacity:.14}.work .fern.b{left:-230px;top:40%;opacity:.2}}
+.areas .fern{opacity:.9}.areas .fern.b{opacity:.9}
+@media(max-width:820px){.areas .fern,.areas .fern.b{opacity:.14}}
+.group{margin:70px 0 22px;font-size:1.3rem}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tile{padding:28px}
+.tile h4{font-family:Manrope,system-ui,sans-serif;font-size:1.1rem;line-height:1.3;margin-bottom:10px;text-wrap:balance}
+.tile p{color:#dcdcdc;font-size:.9rem}
+.tile .industry{font-size:.66rem;padding:4px 11px}
+@media(max-width:960px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}}
+.work .fern.b{top:900px}
 @media(prefers-reduced-transparency:reduce){.glass:before,.glass:after{display:none}.glass{background:#fff}.dark .glass{background:#161616}}
 </style>
 </head>
 <body>
 <div class="bar"><div class="wrap"><nav class="glass">
   <a class="brand" href="#"><img src="mark.svg" alt="">Black Fern AI</a>
-  <div class="links"><a href="#services">Services</a><a href="#process">How we work</a><a href="#about">Who you work with</a><a class="btn" href="#contact">Get in touch</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">How we work</a><a href="#about">Who you work with</a><a class="btn" href="#contact">Get in touch</a></div>
 </nav></div></div>
 
 <header>
@@ -119,12 +146,59 @@ header .fern.b{height:96%;left:calc(50% - 560px);right:auto;top:14%;transform:ro
     <div class="hero"><div class="panel glass">
       <h1>Put AI to work <em>inside your organization.</em></h1>
       <p>We help you decide where AI is worth using, build it into the way work already gets done, and make sure your people actually use it.</p>
-      <div class="actions"><a class="btn" href="#contact">Start a conversation</a><a class="btn ghost" href="#services">See what we do</a></div>
+      <div class="actions"><a class="btn" href="#contact">Start a conversation</a><a class="btn ghost" href="#work">See our work</a></div>
     </div></div>
   </div>
 </header>
 
 <main>
+<section class="work dark" id="work">
+  <img class="fern" src="fern-white.svg" alt="">
+  <img class="fern b" src="fern-white.svg" alt="">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2>Built and tested on real problems</h2>
+    <p class="lead">Software that connects systems, puts AI to work and removes manual effort. Clients are kept anonymous.</p>
+    <div class="cases">
+      <article class="case glass">
+        <div class="art"><svg viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><rect x="42" y="102" width="22" height="48" rx="5" fill="#fff" fill-opacity="0.12" stroke-opacity=".4"/><rect x="74" y="84" width="22" height="66" rx="5" fill="#fff" fill-opacity="0.22" stroke-opacity=".4"/><rect x="106" y="92" width="22" height="58" rx="5" fill="#fff" fill-opacity="0.32" stroke-opacity=".4"/><rect x="138" y="66" width="22" height="84" rx="5" fill="#fff" fill-opacity="0.42000000000000004" stroke-opacity=".4"/><rect x="170" y="74" width="22" height="76" rx="5" fill="#fff" fill-opacity="0.52" stroke-opacity=".4"/><rect x="202" y="46" width="22" height="104" rx="5" fill="#fff" fill-opacity="0.62" stroke-opacity=".4"/><rect x="234" y="28" width="22" height="122" rx="5" fill="#fff" fill-opacity="0.7200000000000001" stroke-opacity=".4"/><path d="M30 152h262" stroke-opacity=".5"/><path d="M53 80l32-16 32 6 32-26 32 6 32-26 32-14" stroke-width="2"/></svg></div>
+        <div class="body"><span class="industry">Veterinary</span><h3>Live financials for a seven-clinic group</h3><p>Every clinic's accounting brought into one live profit and loss and balance sheet. The books have to pass a set of balance checks before a number is shown.</p><ul><li>Accounting data</li><li>Live dashboard</li><li>Built-in checks</li></ul></div>
+      </article>
+      <article class="case glass">
+        <div class="art"><svg viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M40 34C100 34 100 90 160 90" stroke-opacity=".4"/><rect x="16" y="20" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M29 34h22" stroke-width="4" stroke-opacity=".7"/><path d="M40 90C100 90 100 90 160 90" stroke-opacity=".4"/><rect x="16" y="76" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M29 90h22" stroke-width="4" stroke-opacity=".7"/><path d="M40 146C100 146 100 90 160 90" stroke-opacity=".4"/><rect x="16" y="132" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M29 146h22" stroke-width="4" stroke-opacity=".7"/><path d="M280 34C220 34 220 90 160 90" stroke-opacity=".4"/><rect x="256" y="20" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M269 34h22" stroke-width="4" stroke-opacity=".7"/><path d="M280 90C220 90 220 90 160 90" stroke-opacity=".4"/><rect x="256" y="76" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M269 90h22" stroke-width="4" stroke-opacity=".7"/><path d="M280 146C220 146 220 90 160 90" stroke-opacity=".4"/><rect x="256" y="132" width="48" height="28" rx="9" fill="#222" stroke-opacity=".5"/><path d="M269 146h22" stroke-width="4" stroke-opacity=".7"/><circle cx="160" cy="90" r="34" fill="#fff" fill-opacity=".16"/><circle cx="160" cy="90" r="18" fill="#fff" stroke="none"/></svg></div>
+        <div class="body"><span class="industry">Healthcare</span><h3>A data platform for clinics and research sites</h3><p>Accounting, booking, medical record, advertising and phone systems pulled into one view per business, with an assistant that answers questions in plain English and loud warnings when a data feed looks wrong.</p><ul><li>System integration</li><li>AI assistant</li><li>Forecasting</li></ul></div>
+      </article>
+      <article class="case glass">
+        <div class="art"><svg viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="30" width="252" height="26" rx="13" fill="#fff" fill-opacity="0.18" stroke-opacity=".18"/><circle cx="50" cy="43" r="5" fill="#fff" fill-opacity="1" stroke="none"/><path d="M66 43h170" stroke-width="5" stroke-opacity="1"/><rect x="34" y="66" width="252" height="26" rx="13" fill="#fff" fill-opacity="0.07" stroke-opacity=".18"/><circle cx="50" cy="79" r="5" fill="#fff" fill-opacity="0.6" stroke="none"/><path d="M66 79h130" stroke-width="5" stroke-opacity="0.6"/><rect x="34" y="102" width="252" height="26" rx="13" fill="#fff" fill-opacity="0.05" stroke-opacity=".18"/><circle cx="50" cy="115" r="5" fill="#fff" fill-opacity="0.4" stroke="none"/><path d="M66 115h152" stroke-width="5" stroke-opacity="0.4"/><rect x="34" y="138" width="252" height="26" rx="13" fill="#fff" fill-opacity="0.03" stroke-opacity=".18"/><circle cx="50" cy="151" r="5" fill="#fff" fill-opacity="0.25" stroke="none"/><path d="M66 151h100" stroke-width="5" stroke-opacity="0.25"/></svg></div>
+        <div class="body"><span class="industry">Healthcare</span><h3>AI search visibility platform</h3><p>A product that shows clinics how often AI assistants recommend them. It reads a clinic's website, asks several AI engines the questions patients ask, grades every answer, tracks the results over time and points to what to fix.</p><ul><li>AI product</li><li>Several AI engines</li><li>Reporting</li></ul></div>
+      </article>
+      <article class="case glass">
+        <div class="art"><svg viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M34 36h50" stroke-width="4" stroke-opacity=".8"/><rect x="34" y="52" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.06" stroke-opacity=".25"/><path d="M45 63h44M45 72h26" stroke-width="3" stroke-opacity=".55"/><rect x="34" y="90" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.06" stroke-opacity=".25"/><path d="M45 101h44M45 110h26" stroke-width="3" stroke-opacity=".55"/><rect x="34" y="128" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.06" stroke-opacity=".25"/><path d="M45 139h44M45 148h26" stroke-width="3" stroke-opacity=".55"/><path d="M122 36h50" stroke-width="4" stroke-opacity=".8"/><rect x="122" y="52" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.12" stroke-opacity=".25"/><path d="M133 63h44M133 72h26" stroke-width="3" stroke-opacity=".55"/><rect x="122" y="90" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.12" stroke-opacity=".25"/><path d="M133 101h44M133 110h26" stroke-width="3" stroke-opacity=".55"/><path d="M210 36h50" stroke-width="4" stroke-opacity=".8"/><rect x="210" y="52" width="76" height="30" rx="8" fill="#fff" fill-opacity="0.18" stroke-opacity=".25"/><path d="M221 63h44M221 72h26" stroke-width="3" stroke-opacity=".55"/><path d="M72 168c40 8 108 6 160-62m0 0-16 4m16-4v17" stroke-opacity=".5" stroke-width="1.5"/></svg></div>
+        <div class="body"><span class="industry">Commercial insurance</span><h3>Sales prospect tracker with an AI assistant</h3><p>A private tool for following prospects through the pipeline, with follow-ups, renewal windows, duplicate clean-up and spreadsheet import and export. The assistant is designed so names, phone numbers and emails are swapped for codes before the AI sees them.</p><ul><li>Custom software</li><li>AI assistant</li><li>Privacy by design</li></ul></div>
+      </article>
+      <article class="case glass">
+        <div class="art"><svg viewBox="0 0 320 180" aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 128C50 118 66 70 128 76S206 140 262 106s52-70 74-76" stroke-width="12" stroke-opacity=".9"/><polygon points="40,66 78,54 90,84 54,100" fill="#fff" fill-opacity="0.07" stroke-opacity=".45"/><polygon points="118,34 164,30 166,58 124,58" fill="#fff" fill-opacity="0.22" stroke-opacity=".45"/><polygon points="172,36 212,48 202,84 170,62" fill="#fff" fill-opacity="0.07" stroke-opacity=".45"/><polygon points="96,102 136,98 150,138 108,142" fill="#fff" fill-opacity="0.07" stroke-opacity=".45"/><polygon points="168,132 214,134 220,164 172,162" fill="#fff" fill-opacity="0.2" stroke-opacity=".45"/><polygon points="232,126 276,106 292,136 248,154" fill="#fff" fill-opacity="0.07" stroke-opacity=".45"/><polygon points="226,52 262,40 272,68 238,82" fill="#fff" fill-opacity="0.07" stroke-opacity=".45"/></svg></div>
+        <div class="body"><span class="industry">Environmental</span><h3>Land screening for river sites</h3><p>A scoping tool that checks more than 165,000 land parcels along 36 rivers against the physical needs of a site, including access, slope, flood zones and protected areas, using open government data. The result is a ranked list people can filter and download.</p><ul><li>Data analysis</li><li>Mapping data</li><li>Decision support</li></ul></div>
+      </article>
+    </div>
+    <h3 class="group">More builds</h3>
+    <div class="tiles">
+      <article class="tile glass"><span class="industry">Clinical research</span><h4>Study operations dashboard</h4><p>Enrolment, studies and finances for a research site, refreshed daily, including a multi-year forecast rebuilt from the team's own workbook.</p></article>
+      <article class="tile glass"><span class="industry">Specialist medicine</span><h4>Operations view with patient data kept local</h4><p>Staff drag in medical record exports and see referrals, backlog, procedures and cancellations. Files are read in the browser and never uploaded.</p></article>
+      <article class="tile glass"><span class="industry">Medical clinic</span><h4>A website AI answers can read</h4><p>A clinic website rebuilt so that search engines and AI assistants can find the facts about its services stated plainly.</p></article>
+      <article class="tile glass"><span class="industry">On-demand logistics</span><h4>Truck booking and dispatch</h4><p>Customers get an estimate, book and track the job. Drivers manage work from their phone and dispatch runs it all from one screen.</p></article>
+      <article class="tile glass"><span class="industry">Seniors living</span><h4>Large-print daily activity page</h4><p>A dense monthly activity calendar turned into one clear page for each day, checked before anything is published.</p></article>
+      <article class="tile glass"><span class="industry">Productivity</span><h4>Screenshot to calendar</h4><p>One tap turns any screenshot into a calendar event or task.</p></article>
+    </div>
+    <h3 class="group">Prototypes and early builds</h3>
+    <div class="tiles">
+      <article class="tile glass"><span class="industry">Customer support</span><h4>Ticket routing</h4><p>Ranks open support tickets by urgency and assigns each to the right person based on skill, working hours, calendar and workload.</p></article>
+      <article class="tile glass"><span class="industry">Veterans care</span><h4>Rehabilitation case coordination</h4><p>A working demonstration that follows each case from referral through assessment, plan and provider follow-up.</p></article>
+      <article class="tile glass"><span class="industry">Long-term care</span><h4>Voice companion and family planning agent</h4><p>A spoken companion for residents, and an agent that helps families plan care, with nothing sent without their approval.</p></article>
+    </div>
+  </div>
+</section>
+
 <section id="services">
   <img class="fern" src="fern.svg" alt="">
   <img class="fern b" src="fern.svg" alt="">
@@ -140,9 +214,9 @@ header .fern.b{height:96%;left:calc(50% - 560px);right:auto;top:14%;transform:ro
   </div>
 </section>
 
-<section class="areas dark">
-  <img class="fern" src="fern-white.svg" alt="">
-  <img class="fern b" src="fern-white.svg" alt="">
+<section class="areas">
+  <img class="fern" src="fern.svg" alt="">
+  <img class="fern b" src="fern.svg" alt="">
   <div class="wrap">
     <div class="eyebrow">Where it helps</div>
     <h2>The everyday work that eats the week</h2>
